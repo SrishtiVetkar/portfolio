@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Srishti Vetkar — Portfolio</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+:root{
+  --primary: #0dcaf0;
+  --secondary: #ffc107;
+  --bg-dark: #121212;
+  --bg-card: #1e1e1e;
+  --text-light: #f8f9fa;
+  --muted: #adb5bd;
+}
+
+body{
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: var(--text-light);
+  background: var(--bg-dark);
+  scroll-behavior:smooth;
+}
+
+.navbar{
+  background: #1a1a1a;
+  box-shadow:0 4px 12px rgba(0,0,0,0.6);
+}
+.navbar-brand{
+  font-weight:800;
+  color:var(--primary)!important;
+}
+.nav-link{
+  font-weight:500;
+  margin:0 .5rem;
+  color:var(--text-light)!important;
+  transition: color .3s;
+}
+.nav-link:hover{color:var(--secondary)!important}
+
+.hero{
+  padding:6rem 0;
+  background: linear-gradient(135deg, #0d0d0d, #1b1c1d);
+  color:var(--text-light);
+  border-radius:0 0 50px 50px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+.hero .btn{
+  transition: transform .3s, box-shadow .3s;
+}
+.hero .btn:hover{
+  transform: translateY(-3px);
+  box-shadow:0 5px 20px rgba(13,202,240,0.4);
+}
+
+.profile-pic{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+  border:6px solid rgba(220, 244, 12, 0.926);
+  box-shadow:0 8px 25px rgba(0,0,0,0.6);
+  margin-bottom:1rem;
+}
+
+.section-title{
+  font-weight:800;
+  color:var(--primary);
+  margin-bottom:1rem;
+  position:relative;
+  font-size:1.7rem;
+}
+.section-title::after{
+  content:"";
+  display:block;
+  width:70px;
+  height:4px;
+  background:var(--secondary);
+  margin-top:.5rem;
+  border-radius:2px;
+}
+
+.card-slim, .project-card{
+  border:0;
+  border-radius:20px;
+  background: var(--bg-card);
+  padding:2rem;
+  box-shadow:0 6px 20px rgba(0,0,0,0.6);
+  transition:transform .3s, box-shadow .3s, border .3s;
+}
+.card-slim:hover, .project-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(0,0,0,0.8);
+  border: 2px solid var(--primary);
+}
+
+.skill-bullet{
+  display:inline-block;
+  margin:6px 8px;
+  padding:10px 16px;
+  border-radius:30px;
+  background: linear-gradient(135deg, rgba(13,202,240,0.2), rgba(255,193,7,0.2));
+  color:var(--primary);
+  font-size:1rem;
+  font-weight:500;
+  transition:all .3s;
+}
+.skill-bullet:hover{
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color:#000;
+  transform:scale(1.05);
+}
+
+#contactForm .form-control{
+  border-radius:12px;
+  box-shadow:none;
+  border:1px solid #333;
+  background:#2a2a2a;
+  color:var(--text-light);
+  transition:border .3s, box-shadow .3s;
+}
+#contactForm .form-control:focus{
+  border-color:var(--primary);
+  box-shadow:0 0 10px rgba(13,202,240,0.5);
+}
+
+footer{
+  padding:2rem 0;
+  margin-top:3rem;
+  background:#1a1a1a;
+  text-align:center;
+  border-top:3px solid var(--primary);
+  color:var(--muted);
+}
+</style>
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Srishti Vetkar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#internships">Internships</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="btn btn-primary ms-2" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero text-center">
+  <div class="container">
+    <h1 class="fw-bold">Srishti Vetkar</h1>
+    <p class="lead">Aspiring AI &amp; ML Engineer | Problem Solver | Innovator</p>
+    <p> Experienced with Python, Java, PHP, Flask,MySql</p>
+    <a href="#projects" class="btn btn-light me-2">View Projects</a>
+    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+  </div>
+</header>
+
+<section id="about" class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          Hi, I’m <strong>Srishti Vetkar</strong>, a Computer Science & Engineering student specializing in
+          <strong>Artificial Intelligence & Machine Learning</strong>.  
+          I have completed internships in <strong>Web Development</strong> at
+          <em>SVGS Academy</em> and <em>Scalefull Technologies</em>, where I built
+          responsive and user-friendly websites.  
+          I am passionate about <strong>web technologies</strong>, <strong>problem solving</strong>, and
+          creating digital solutions that make an impact.
+        </p>
+        <a href="#contact" class="btn btn-primary">Contact Me</a>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="srishti.jpg" alt="Srishti Vetkar" class="img-fluid rounded-circle shadow-lg" style="max-width: 300px;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="container py-5">
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div id="education" class="card-slim">
+        <h5 class="section-title">Education</h5>
+        <ul>
+          <li><strong>Diploma in Computer Engineering (MSBTE)</strong> — 86.45%</li>
+          <li><strong>BE CSE (AI &amp; ML)</strong>, Gharda Institute of Technology, Khed — Direct Second Year Admission (2nd Year completed)</li>
+        </ul>
+      </div>
+
+      <div id="internships" class="card-slim mt-4">
+        <h5 class="section-title">Internships &amp; Experience</h5>
+        <ul>
+          <li>SVGS Academy — Python Internship</li>
+          <li>Scalefull Technologies — Web Development Internship</li>
+
+        </ul>
+      </div>
+    </div>
+
+    <div class="col-lg-6">
+      <div id="skills" class="card-slim">
+        <h5 class="section-title">Skills</h5>
+        <div class="d-flex flex-wrap">
+          <span class="skill-bullet">Python</span>
+          <span class="skill-bullet">Java</span>
+          <span class="skill-bullet">PHP</span>
+          <span class="skill-bullet">HTML</span>
+          <span class="skill-bullet">CSS</span>
+          <span class="skill-bullet">JavaScript</span>
+          <span class="skill-bullet">MySQL</span>
+          <span class="skill-bullet">Flask</span>
+          <span class="skill-bullet">C</span>
+          <span class="skill-bullet">OOP Concepts</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="projects" class="mt-5">
+    <h5 class="section-title">Projects</h5>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h6>Mango Transport Billing System</h6>
+          <p>Developed using Python Tkinter for calculating and generating bills for mango transportation.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h6>Fertilizer Recommendation System</h6>
+          <p>Java Swing based project recommending fertilizers based on crop and soil inputs.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h6>Mango Ordering Website</h6>
+          <p>Built with HTML, CSS, Flask, and MySQL for online mango ordering functionality.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h6>AgriConnect Platform</h6>
+          <p>A web platform using HTML, CSS, Flask, MySQL, and JS for landowner-farmer connections.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+          <h6>FruitBox Ordering Website</h6>
+          <p>Developed with HTML, CSS, Bootstrap, and JS for ordering fruit boxes online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="mt-5">
+    <div class="row">
+      <div class="col-lg-8">
+        <h5 class="section-title">Contact Me</h5>
+        <form id="contactForm">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+      <div class="col-lg-4">
+        <div class="card-slim">
+          <h6>Quick Info</h6>
+          <p><strong>Email:</strong> <a href="mailto:youremail@example.com">vetkarsrishti@gmail.com</a></p>
+          <p><strong>Location:</strong>Devgad, Sindhudurg, India</p>
+          <p><strong>Availability:</strong> Open to internships &amp; beginner roles</p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/SrishtiVetkar" target="_blank">https://github.com/SrishtiVetkar</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/srishti-vetkar" target="_blank">https://www.linkedin.com/in/srishti-vetkar</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> Srishti Vetkar </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Thank you! This is a demo. Replace with backend email handling.');
+    this.reset();
+  });
+</script>
+</body>
+</html>
